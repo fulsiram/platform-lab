@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/warp-tech/warpgate
-  tag: "0.23.3@sha256:82ad05d8e2248b2fb98c9f64131b209a931f093e23917d8d2dc09968a2b2ae97"
+  tag: "0.32.0@sha256:0105e9c3ff9ed2d65a064973410db578eeeead7fb756e3a38f9dbb01e5f6ef5b"
   pullPolicy: IfNotPresent
 
 setup:
